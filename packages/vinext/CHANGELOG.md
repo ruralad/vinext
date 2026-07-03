@@ -1,5 +1,23 @@
 # vinext
 
+## 0.3.0
+
+### Features
+
+- **Create:** add create-vinext-app (#2483)
+- **Build:** require Vite 8 (#2486)
+- **Init:** default to Workers Cache on Cloudflare (#2482)
+
+### Bug Fixes
+
+- **Check:** mark cache components partially supported (#2507)
+- **Config:** tsconfig paths — longest-prefix matching and stylesheet-scoped aliases (#2504)
+
+### Contributors
+
+- @james-elicx
+- @southpolesteve
+
 ## 0.2.1
 
 ### Bug Fixes
